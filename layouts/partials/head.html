@@ -15,7 +15,7 @@
     <link rel="canonical" href="{{ .Permalink }}">
 
     <title>{{ block "title" . }}{{- partial "title.html" . -}}{{ end }}</title>
-    <meta name="theme-color" content="#87583c">
+    <meta name="theme-color" content="#7851a9">
     <meta name="description" content="{{ partial "description.html" . }}">
     <meta name="keywords" content="{{ delimit (partial "keywords.html" .) ", " }}">
 
@@ -42,8 +42,6 @@
     {{- range .AllTranslations -}}
     <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
     {{- end }}
-
-    <meta name="theme-color" content="#ffffff">
 
     {{- block "custom-head" . }}{{ partial "custom-head.html" . }}{{ end }}
     {{- block "custom-scripts" . }}{{ partial "custom-scripts.html" . }}{{ end }}
