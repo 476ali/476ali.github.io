@@ -2,7 +2,6 @@
 date: '2026-11-14T19:46:38+05:30'
 title: 'Abyssus Cordis'
 private: true
-draft: true
 ---
 
 To suture wounds is not to return to the prior; per contra one that ramifies
